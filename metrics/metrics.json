@@ -1,0 +1,6 @@
+{
+  "test_auc": 0.8276,
+  "best_cv_auc": 0.8318,
+  "run_id": "e18d7d30acdf495cbd79708f924af87d",
+  "model_version": 1
+}
